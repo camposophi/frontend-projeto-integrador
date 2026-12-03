@@ -484,7 +484,6 @@ if (formAdmin) {
         setTimeout(() => (msgAdmin.hidden = true), 3500);
     }
 
-    // Preenche o formulário ao clicar em "Editar" na tabela
     tabelaAdmin.addEventListener('click', (event) => {
         if (event.target.classList.contains('btn-editar-admin')) {
             const id = Number(event.target.dataset.id);
@@ -507,7 +506,6 @@ if (formAdmin) {
 
     btnCancelar.addEventListener('click', resetarFormularioAdmin);
 
-    // Envia cadastro novo (POST) ou atualização (PUT)
     formAdmin.addEventListener('submit', (event) => {
         event.preventDefault();
 
